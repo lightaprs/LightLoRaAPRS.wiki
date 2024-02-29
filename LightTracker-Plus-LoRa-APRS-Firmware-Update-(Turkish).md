@@ -77,3 +77,22 @@ Eğer cihazınızdaki tüm ayarları sıfırlamak istiyorsanız, ya da cihaza da
 **File         :** spiffs.bin
 
 Unutmayın bu işlemi yaparsanız mevcut ayarlarınız sıfırlanacaktır. Tekrar tanımlamak zorunda kalırsınız.
+
+### 4) ESP32 FLASH DOWNLOAD TOOL - Program ile Yazılım Yükleme (2. Alternatif)
+
+Eğer yukarıdaki yöntemle yani Chrome ile güncelleme yapamadıysanız o zaman aşağıdaki linkten Windows bilgisayarınıza yükleyeceğiniz program ile de program yüklemesi yapabilirsiniz.
+
+[https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools)
+
+Yukarıdaki linkteki sayfayı açtığınızda aşağıdaki ekran görüntüsündeki linke tıklayarak indirme işletimini başlatabilirsiniz.
+
+<img width="682" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/5b8a657f-f814-45e3-b2b0-35d182977e09">
+
+Programı indirdikten sonra ilk açtığınızda aşağıdaki seçimleri yapıyorsunuz.
+
+![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/3d1f8b84-095e-44b9-8fbf-b0326fe13be8)
+
+Ardından açılan ekranda yine indirdiğimiz firmware dosyasını seçip Flash Adresini de "**0x10000**" olarak güncelliyoruz. USB'nin bağlı olduğu COM portunu seçtikten sonra da güncelleme işlemini başlatıyoruz.
+
+![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/943cf22e-988a-441e-831a-1144867f367d)
+

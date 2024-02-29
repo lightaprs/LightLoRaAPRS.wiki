@@ -52,7 +52,7 @@ Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değer
 
 İkinci olarak da "**Choose File**" seçeneğini kullanarak indirdiğimiz firmware_vX_X_X.bin dosyasını seçiyoruz.
 
-**ÖNEMLİ NOT:** Firmware güncellemesi cihazdaki konfigürasyon ayarlarını (çağrı kodunuz, wi-fi şifreleri, vs.) ezmez veya sıfırlamaz. Onların sıfırlanması için başka bir dosyanın (spiffs.bin) başka bir flash adresine yüklenmesi gerekiyor. Bu konudaki bilgiyi yazının sonunda bulabilirsiniz. 
+**ÖNEMLİ NOT:** Firmware güncellemesi cihazdaki konfigürasyon ayarlarını (çağrı kodunuz, wi-fi şifreleri, vs.) silmez veya sıfırlamaz. Onların sıfırlanması için başka bir dosyanın (spiffs.bin) başka bir flash adresine yüklenmesi gerekiyor. Bu konudaki bilgiyi yazının sonunda bulabilirsiniz. 
 
 <img width="562" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/8665836a-1643-4a5f-b9f0-5e9ae820fd6c">
 

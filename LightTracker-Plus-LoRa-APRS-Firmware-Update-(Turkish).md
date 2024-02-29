@@ -4,7 +4,15 @@ Eğer elinizde [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plu
 
 <img src="https://raw.githubusercontent.com/lightaprs/LightTracker-Plus-1.0/main/images/lighttracker_plus_with_antenna.jpg" width="600">
 
-### 1) Cihazı Programlama Moduna (Boot + Reset) Alma
+### 1) Firmware (Yazılım) Dosyasını İndirme
+
+Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version v1.0.1 idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
+
+<img width="1018" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/f66d6ac0-d990-4d37-a8a3-279d84f84ff9">
+
+**lightracker_plus_aprs_firmware_vX_X_X.zip** formatındaki zip dosyasını bilgisayarınıza indirdikten sonra açıp bir sonraki adıma geçebilirsiniz. 
+
+### 2) Cihazı Programlama Moduna (Boot + Reset) Alma
 
 Cihaza yazılım yüklemeden önce USB kablosu ile bilgisayara bağlamanız ve ardından cihazı açıkken (ON) programlama moduna almanız gerekiyor. Programlama moduna almak için de **önce** BOOT düğmesini basılı tutarken ardından RESET düğmesine basmamız ve sonra da her iki düğmeyi bırakmamız gerekiyor.
 
@@ -12,7 +20,7 @@ Cihaza yazılım yüklemeden önce USB kablosu ile bilgisayara bağlamanız ve a
 
 Bu işlem sonrası ekran donacak yani cihaz üzerindeki mevcut yazılım çalışmayacak, cihaz programlamaya hazır hale gelecektir. Eğer Windows işletim sistemi kullanıyorsanız cihazı programlama moduna düzgünce almayı başardıysanız, sanki bilgisayardan USB kablosu çıkarıp tekrar takmış gibi ses gelecektir.
 
-### 2) ESPTOOL - Web Arayüzünden Yazılım Yükleme (1. Alternatif)
+### 3) ESPTOOL - Web Arayüzünden Yazılım Yükleme (1. Alternatif)
 
 ESP32 tabanlı cihazlara yazılım yüklemenin en kolay yolu aşağıdaki adresi kullanarak Chrome aracılığı ile yükleme yapmaktır. Bu sayede bilgisayarınıza herhangi bir program yüklemek zorunda kalmazsınız.
 
@@ -27,10 +35,22 @@ Açılan sayfada önce "**Connect**" düğmesine tıklıyoruz ve karşımıza a�
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/ceb069dd-2134-47db-ade7-c280c2f6fba9)
 
 Yukarıdaki popup ekranında da üzerinde "**USB JTAG/serial debug unit**" yazan satırı seçip ardından "Bağlan" düğmesine tıklıyoruz. 
-Eğer "**USB JTAG/serial debug unit**" yazan bir satır çıkmaz ise ya cihazınızı ilk adımda anlattığımız şekilde programlama moduna alamamışsınızdır, ya da Windows işletim sistemindeki Aygıt Yöneticisi usb bağlantısına erişim izni vermemiştir.
 
+**ÖNEMLİ NOT:** Eğer "**USB JTAG/serial debug unit**" yazan bir satır çıkmaz ise, ya cihazınızı ilk adımda anlattığımız şekilde programlama moduna alamamışsınızdır, ya da Windows işletim sistemindeki Aygıt Yöneticisi usb bağlantısına erişim izni vermemiştir.
 
+<img width="686" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/bb5f0caa-0d53-40c6-96d3-170218ef744b">
 
+"**Bağlan**" dedikten sonra ana sayfadaki siyah konsol ekranında yukarıda kırmızı çerçeve içine alınmış mesajlar çıktı ise cihazını yazılım (firmware) yüklemeye hazır demektir.
 
+<img width="607" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a2fd7e1a-6d7b-481e-b281-225cca5aa8c9">
 
+Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x1000** olarak değiştiriyoruz.
+
+**Flash Address:** 0x1000
+
+**File         :** firmware_vX_X_X.bin
+
+İkinci olarak da "**Choose File**" seçeneğini kullanarak indirdiğimiz firmware.bin dosyasını seçiyoruz.
+
+<img width="562" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/8665836a-1643-4a5f-b9f0-5e9ae820fd6c">
 

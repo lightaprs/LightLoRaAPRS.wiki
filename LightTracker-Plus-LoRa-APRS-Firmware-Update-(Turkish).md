@@ -44,13 +44,36 @@ Yukarıdaki popup ekranında da üzerinde "**USB JTAG/serial debug unit**" yazan
 
 <img width="607" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a2fd7e1a-6d7b-481e-b281-225cca5aa8c9">
 
-Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x1000** olarak değiştiriyoruz.
+Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz.
 
-**Flash Address:** 0x1000
+**Flash Address:** 0x10000
 
 **File         :** firmware_vX_X_X.bin
 
-İkinci olarak da "**Choose File**" seçeneğini kullanarak indirdiğimiz firmware.bin dosyasını seçiyoruz.
+İkinci olarak da "**Choose File**" seçeneğini kullanarak indirdiğimiz firmware_vX_X_X.bin dosyasını seçiyoruz.
+
+**ÖNEMLİ NOT:** Firmware güncellemesi cihazdaki konfigürasyon ayarlarını (çağrı kodunuz, wi-fi şifreleri, vs.) ezmez veya sıfırlamaz. Onların sıfırlanması için başka bir dosyanın (spiffs.bin) başka bir flash adresine yüklenmesi gerekiyor. Bu konudaki bilgiyi yazının sonunda bulabilirsiniz. 
 
 <img width="562" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/8665836a-1643-4a5f-b9f0-5e9ae820fd6c">
 
+Flash Adresini **0x10000** olarak güncelledikten ve firmware dosyasını seçtikten sonra da aşağıdaki ekran görüntüsündeki gibi "**Program**" düğmesine tıklıyoruz.
+
+<img width="662" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/043d36e0-0382-4243-86a7-daadbab35317">
+
+Ardından cihaza yazılım yükleme işlemi başlıyor. Yaklaşık 7-8 saniye süren işlem sonrasında konsol ekranının en altında aşağıdaki gibi bir log görüyor olmanız lazım.
+
+<img width="628" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/01f97ff6-7cce-413c-8086-42165e1d3004">
+
+Artık cihazınızın kapatıp/açıp yeni yazılımın devreye girip girmediğini kontrol edebilirsiniz. Cihaz ilk açılırken ekranda kısa bir süre "Version" bilgisini göstermektedir. Eğer yüklediğiniz versiyon ile ekranda çıkan aynı ise güncelleme işlemi sorunsuz olmuş demektir.
+
+**Konfigürasyon Dosyalarını Yükleme/Sıfırlama**
+
+Eğer cihazınızdaki tüm ayarları sıfırlamak istiyorsanız, ya da cihaza daha önce hiç konfigürasyon dosyası yüklenmediyse (ya da cihazın flash'ı silindi) ise aşağıdaki gibi "**spiffs.bin**" dosyasının da güncellenmesi gerekiyor flash adresi olarak da "0x670000" seçilerek.
+
+<img width="600" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/bad3059f-14c2-4f6d-98dd-0ee13d07e622">
+
+**Flash Address:** 0x670000
+
+**File         :** spiffs.bin
+
+Unutmayın bu işlemi yaparsanız mevcut ayarlarınız sıfırlanacaktır. Tekrar tanımlamak zorunda kalırsınız.

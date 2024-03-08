@@ -1,18 +1,18 @@
-## LightTracker Plus LoRa APRS Yazılım Güncelleme Kılavuzu
+# LightTracker Plus LoRa APRS Yazılım Güncelleme Kılavuzu
 
 Eğer elinizde [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0/) var ve yazılım güncellemesi ihtiyacı varsa aşağıdaki yöntemlerden birini kullanarak yazılım güncellemesi yapabilirsiniz.
 
 <img src="https://raw.githubusercontent.com/lightaprs/LightTracker-Plus-1.0/main/images/lighttracker_plus_with_antenna.jpg" width="600">
 
-### 1) Firmware (Yazılım) Dosyasını İndirme
+## 1) Firmware (Yazılım) Dosyasını İndirme
 
-Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version v1.0.1 idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
+Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version **v1.0.2** idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
 
 <img width="1018" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/f66d6ac0-d990-4d37-a8a3-279d84f84ff9">
 
 **lightracker_plus_aprs_firmware_vX_X_X.zip** formatındaki zip dosyasını bilgisayarınıza indirdikten sonra açıp bir sonraki adıma geçebilirsiniz. 
 
-### 2) Cihazı Programlama Moduna (Boot + Reset) Alma
+## 2) Cihazı Programlama Moduna (Boot + Reset) Alma
 
 Cihaza yazılım yüklemeden önce USB kablosu ile bilgisayara bağlamanız ve ardından cihazı açıkken (ON) programlama moduna almanız gerekiyor. Programlama moduna almak için de **önce** BOOT düğmesini basılı tutarken ardından RESET düğmesine basmamız ve sonra da her iki düğmeyi bırakmamız gerekiyor.
 
@@ -20,7 +20,7 @@ Cihaza yazılım yüklemeden önce USB kablosu ile bilgisayara bağlamanız ve a
 
 Bu işlem sonrası ekran donacak yani cihaz üzerindeki mevcut yazılım çalışmayacak, cihaz programlamaya hazır hale gelecektir. Eğer Windows işletim sistemi kullanıyorsanız cihazı programlama moduna düzgünce almayı başardıysanız, sanki bilgisayardan USB kablosu çıkarıp tekrar takmış gibi ses gelecektir.
 
-### 3) ESPTOOL - Web Arayüzünden Yazılım Yükleme (1. Alternatif)
+## 3) ESPTOOL - Web Arayüzünden Yazılım Yükleme (1. Alternatif)
 
 ESP32 tabanlı cihazlara yazılım yüklemenin en kolay yolu aşağıdaki adresi kullanarak Chrome aracılığı ile yükleme yapmaktır. Bu sayede bilgisayarınıza herhangi bir program yüklemek zorunda kalmazsınız.
 
@@ -44,7 +44,7 @@ Yukarıdaki popup ekranında da üzerinde "**USB JTAG/serial debug unit**" yazan
 
 <img width="607" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a2fd7e1a-6d7b-481e-b281-225cca5aa8c9">
 
-Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz.
+Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz. (**ÖNEMLİ:** Şayfa yüklendiğinde hazır olarak 0x1000 değeri geliyor, o değeri 0x10000 yapmanız gerekiyor. Yani sonuna bir sıfır daha eklenecek.)
 
 **Flash Address:** 0x10000
 
@@ -66,7 +66,7 @@ Ardından cihaza yazılım yükleme işlemi başlıyor. Yaklaşık 7-8 saniye s�
 
 Artık cihazınızın kapatıp/açıp yeni yazılımın devreye girip girmediğini kontrol edebilirsiniz. Cihaz ilk açılırken ekranda kısa bir süre "Version" bilgisini göstermektedir. Eğer yüklediğiniz versiyon ile ekranda çıkan aynı ise güncelleme işlemi sorunsuz olmuş demektir.
 
-**Konfigürasyon Dosyalarını Yükleme/Sıfırlama**
+### Konfigürasyon Dosyalarını Yükleme/Sıfırlama
 
 Eğer cihazınızdaki tüm ayarları sıfırlamak istiyorsanız, ya da cihaza daha önce hiç konfigürasyon dosyası yüklenmediyse (ya da cihazın flash'ı silindi) ise aşağıdaki gibi "**spiffs.bin**" dosyasının da güncellenmesi gerekiyor flash adresi olarak da "0x670000" seçilerek.
 
@@ -78,7 +78,7 @@ Eğer cihazınızdaki tüm ayarları sıfırlamak istiyorsanız, ya da cihaza da
 
 Unutmayın bu işlemi yaparsanız mevcut ayarlarınız sıfırlanacaktır. Tekrar tanımlamak zorunda kalırsınız.
 
-### 4) ESP32 FLASH DOWNLOAD TOOL - Program ile Yazılım Yükleme (2. Alternatif)
+## 4) ESP32 FLASH DOWNLOAD TOOL - Program ile Yazılım Yükleme (2. Alternatif)
 
 Eğer yukarıdaki yöntemle yani Chrome ile güncelleme yapamadıysanız o zaman aşağıdaki linkten Windows bilgisayarınıza yükleyeceğiniz program ile de program yüklemesi yapabilirsiniz.
 

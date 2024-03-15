@@ -43,3 +43,5 @@ Choose **firmware.bin** file downloaded in first step.
 Then click on the "**Update**" button to start update process.
 
 <img width="460" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/c5d67dd4-6c10-4375-86a3-bf32c6a6498d">
+
+Your device will restart automatically if update process completes successfully.

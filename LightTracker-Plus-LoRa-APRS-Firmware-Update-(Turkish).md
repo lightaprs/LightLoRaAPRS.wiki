@@ -44,7 +44,8 @@ Yukarıdaki popup ekranında da üzerinde "**USB JTAG/serial debug unit**" yazan
 
 <img width="607" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a2fd7e1a-6d7b-481e-b281-225cca5aa8c9">
 
-Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz. (**ÖNEMLİ:** Şayfa yüklendiğinde hazır olarak 0x1000 değeri geliyor, o değeri 0x10000 yapmanız gerekiyor. Yani sonuna bir sıfır daha eklenecek.)
+Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz. 
+(**ÖNEMLİ:** Sayfa yüklendiğinde hazır olarak 0x1000 değeri geliyor, o değeri 0x10000 yapmanız gerekiyor. Yani sonuna bir sıfır daha eklenecek.)
 
 **Flash Address:** 0x10000
 

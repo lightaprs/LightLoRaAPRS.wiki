@@ -6,9 +6,9 @@ Eğer elinizde [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plu
 
 ## 1) Firmware (Yazılım) Dosyasını İndirme
 
-Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version **v1.0.2** idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
+Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version **v1.0.3** idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
 
-<img width="1018" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/f66d6ac0-d990-4d37-a8a3-279d84f84ff9">
+![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/d91debcc-f684-48af-9786-559e327574e9)
 
 **lightracker_plus_aprs_firmware_vX_X_X.zip** formatındaki zip dosyasını bilgisayarınıza indirdikten sonra açıp bir sonraki adıma geçebilirsiniz. 
 

@@ -20,56 +20,55 @@ Before loading software onto the device, you need to connect it to your computer
 
 After this process, the screen will freeze, meaning the existing software on the device will not run, and the device will become ready for programming. If you are using a Windows operating system and have successfully entered programming mode for the device, you will hear a sound similar to unplugging and re-plugging the USB cable from the computer.
 
-## 3) ESPTOOL - Web Arayüzünden Yazılım Yükleme (1. Alternatif)
-
-ESP32 tabanlı cihazlara yazılım yüklemenin en kolay yolu aşağıdaki adresi kullanarak Chrome aracılığı ile yükleme yapmaktır. Bu sayede bilgisayarınıza herhangi bir program yüklemek zorunda kalmazsınız.
+## 3) ESPTOOL - Firmware Upload via Web Interface (1st Alternative)
+The easiest way to upload firmware to ESP32-based devices is through Chrome using the following address. This way, you won't need to install any programs on your computer.
 
 [https://espressif.github.io/esptool-js/](https://espressif.github.io/esptool-js/)
 
-Yukarıdaki linki bilgisayarınızdaki Chrome ile açtığınızda karşınıza aşağıdaki gibi bir sayfa gelecek.
+When you open the above link with Chrome on your computer, you will see a page like the one below.
 
 <img width="542" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/498c6030-bf2b-4a41-b0b9-d4eed99d7b33">
 
-Açılan sayfada önce "**Connect**" düğmesine tıklıyoruz ve karşımıza aşağıdaki gibi bir popup ekranı çıkıyor.
+On the opened page, first, click the "Connect" button, and you will see a popup window like the one below.
 
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/ceb069dd-2134-47db-ade7-c280c2f6fba9)
 
-Yukarıdaki popup ekranında da üzerinde "**USB JTAG/serial debug unit**" yazan satırı seçip ardından "Bağlan" düğmesine tıklıyoruz. 
+In the popup window above, select the line that says "**USB JTAG/serial debug unit**" and then click the "**Connect**" button.
 
-**ÖNEMLİ NOT:** Eğer "**USB JTAG/serial debug unit**" yazan bir satır çıkmaz ise, ya cihazınızı ilk adımda anlattığımız şekilde programlama moduna alamamışsınızdır, ya da Windows işletim sistemindeki Aygıt Yöneticisi usb bağlantısına erişim izni vermemiştir.
+**IMPORTANT NOTE:** If you do not see a line that says "**USB JTAG/serial debug unit**," either you may not have put your device into programming mode as described in the first step, or the Device Manager in the Windows operating system has not granted access permission to the USB connection.
 
 <img width="686" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/bb5f0caa-0d53-40c6-96d3-170218ef744b">
 
-"**Bağlan**" dedikten sonra ana sayfadaki siyah konsol ekranında yukarıda kırmızı çerçeve içine alınmış mesajlar çıktı ise cihazını yazılım (firmware) yüklemeye hazır demektir.
+After clicking "**Connect**," if you see the messages highlighted within the red frame in the black console screen on the main page, it means your device is ready to receive firmware (software) upload.
 
 <img width="607" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a2fd7e1a-6d7b-481e-b281-225cca5aa8c9">
 
-Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz. 
-(**ÖNEMLİ:** Sayfa yüklendiğinde hazır olarak 0x1000 değeri geliyor, o değeri 0x10000 yapmanız gerekiyor. Yani sonuna bir sıfır daha eklenecek.)
+Before selecting the firmware file, you should first change the Flash Address value to **0x10000**. (**IMPORTANT**: When the page is loaded, it comes with the default value of 0x1000, but you need to change it to 0x10000. In other words, you need to add one more zero at the end.)
 
 **Flash Address:** 0x10000
 
 **File         :** firmware_vX_X_X.bin
 
-İkinci olarak da "**Choose File**" seçeneğini kullanarak indirdiğimiz firmware_vX_X_X.bin dosyasını seçiyoruz.
+After that, use the "**Choose File**" option to select the firmware_vX_X_X.bin file that you downloaded.
 
-**ÖNEMLİ NOT:** Firmware güncellemesi cihazdaki konfigürasyon ayarlarını (çağrı kodunuz, wi-fi şifreleri, vs.) silmez veya sıfırlamaz. Onların sıfırlanması için başka bir dosyanın (spiffs.bin) başka bir flash adresine yüklenmesi gerekiyor. Bu konudaki bilgiyi yazının sonunda bulabilirsiniz. 
+**IMPORTANT NOTE:** Firmware updates do not erase or reset the configuration settings on the device (such as your call sign, Wi-Fi passwords, etc.). To reset them, another file (spiffs.bin) needs to be uploaded to a different flash address. You can find information about this at the end of the text.
 
 <img width="562" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/8665836a-1643-4a5f-b9f0-5e9ae820fd6c">
 
-Flash Adresini **0x10000** olarak güncelledikten ve firmware dosyasını seçtikten sonra da aşağıdaki ekran görüntüsündeki gibi "**Program**" düğmesine tıklıyoruz.
+After updating the Flash Address to **0x10000** and selecting the firmware file, click the "**Program**" button as shown in the screenshot below.
 
 <img width="662" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/043d36e0-0382-4243-86a7-daadbab35317">
 
-Ardından cihaza yazılım yükleme işlemi başlıyor. Yaklaşık 7-8 saniye süren işlem sonrasında konsol ekranının en altında aşağıdaki gibi bir log görüyor olmanız lazım.
+Then, the firmware uploading process to the device begins. After about 7-8 seconds, you should see a log at the bottom of the console screen like the one below.
 
 <img width="628" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/01f97ff6-7cce-413c-8086-42165e1d3004">
 
-Artık cihazınızın kapatıp/açıp yeni yazılımın devreye girip girmediğini kontrol edebilirsiniz. Cihaz ilk açılırken ekranda kısa bir süre "Version" bilgisini göstermektedir. Eğer yüklediğiniz versiyon ile ekranda çıkan aynı ise güncelleme işlemi sorunsuz olmuş demektir.
+Now you can check whether the new software is in operation by turning your device off and on. When the device first starts up, it briefly displays the "Version" information on the screen. If the version displayed on the screen matches the one you installed, the update process has been successful.
 
-### Konfigürasyon Dosyalarını Yükleme/Sıfırlama
+### Configuration File Upload/Reset
 
-Eğer cihazınızdaki tüm ayarları sıfırlamak istiyorsanız, ya da cihaza daha önce hiç konfigürasyon dosyası yüklenmediyse (ya da cihazın flash'ı silindi) ise aşağıdaki gibi "**spiffs.bin**" dosyasının da güncellenmesi gerekiyor flash adresi olarak da "0x670000" seçilerek.
+
+If you want to reset all settings on your device or if no configuration file has ever been uploaded to the device (or if the device's flash has been erased), you also need to update the "**spiffs.bin**" file as shown below, selecting the flash address as "**0x670000**"
 
 <img width="600" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/bad3059f-14c2-4f6d-98dd-0ee13d07e622">
 
@@ -77,23 +76,22 @@ Eğer cihazınızdaki tüm ayarları sıfırlamak istiyorsanız, ya da cihaza da
 
 **File         :** spiffs.bin
 
-Unutmayın bu işlemi yaparsanız mevcut ayarlarınız sıfırlanacaktır. Tekrar tanımlamak zorunda kalırsınız.
+Remember, if you perform this process, your existing settings will be reset, and you will need to enter them again.
 
-## 4) ESP32 FLASH DOWNLOAD TOOL - Program ile Yazılım Yükleme (2. Alternatif)
+## 1) ESP32 FLASH DOWNLOAD TOOL - Firmware Upload with Program (2nd Alternative)
 
-Eğer yukarıdaki yöntemle yani Chrome ile güncelleme yapamadıysanız o zaman aşağıdaki linkten Windows bilgisayarınıza yükleyeceğiniz program ile de program yüklemesi yapabilirsiniz.
+If you couldn't update with the method above, using Chrome, then you can perform firmware upload with the program you will install on your Windows computer from the link below.
 
 [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools)
 
-Yukarıdaki linkteki sayfayı açtığınızda aşağıdaki ekran görüntüsündeki linke tıklayarak indirme işletimini başlatabilirsiniz.
+When you open the page from the link above, you can start the download process by clicking on the link shown in the screenshot below.
 
 <img width="682" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/5b8a657f-f814-45e3-b2b0-35d182977e09">
 
-Programı indirdikten sonra ilk açtığınızda aşağıdaki seçimleri yapıyorsunuz.
+After downloading the program, when you first open it, you will make the following selections.
 
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/3d1f8b84-095e-44b9-8fbf-b0326fe13be8)
 
-Ardından açılan ekranda yine indirdiğimiz firmware dosyasını seçip Flash Adresini de "**0x10000**" olarak güncelliyoruz. USB'nin bağlı olduğu COM portunu seçtikten sonra da güncelleme işlemini başlatıyoruz.
+Then, on the opened screen, you will again select the firmware file you downloaded and update the Flash Address to "**0x10000**" After selecting the COM port to which the USB is connected, you will start the update process.
 
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/943cf22e-988a-441e-831a-1144867f367d)
-

@@ -2,6 +2,8 @@
 
 Eğer elinizde [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0/) var ve yazılım güncellemesi ihtiyacı varsa aşağıdaki yöntemlerden birini kullanarak yazılım güncellemesi yapabilirsiniz.
 
+**NOT:** Eğer aşağıdaki yöntem zor gelirse ve evinizde Wi-Fi özelliği olan bir bilgisayarınız varsa [bu linkte anlatılan](https://github.com/lightaprs/LightLoRaAPRS/wiki/Web-(OTA)-Firmware-Update) yöntemle daha kolay bir şekilde güncelleme yapabilirsiniz.
+
 <img src="https://raw.githubusercontent.com/lightaprs/LightTracker-Plus-1.0/main/images/lighttracker_plus_with_antenna.jpg" width="600">
 
 ## 1) Firmware (Yazılım) Dosyasını İndirme

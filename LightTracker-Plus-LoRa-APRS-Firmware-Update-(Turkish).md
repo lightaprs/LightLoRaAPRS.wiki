@@ -1,4 +1,4 @@
-# LightTracker Plus LoRa APRS Yazılım Güncelleme Kılavuzu
+# LightTracker Plus LightLoRaAPRS Yazılım Güncelleme Kılavuzu
 
 Eğer elinizde [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0/) var ve yazılım güncellemesi ihtiyacı varsa aşağıdaki yöntemlerden birini kullanarak yazılım güncellemesi yapabilirsiniz.
 
@@ -8,7 +8,7 @@ Eğer elinizde [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plu
 
 ## 1) Firmware (Yazılım) Dosyasını İndirme
 
-Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version **v1.0.3** idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
+Güncel yazılımı [https://github.com/lightaprs/LightLoRaAPRS/releases](https://github.com/lightaprs/LightLoRaAPRS/releases) adresinden aşağıdaki gibi en son versiyonun zip dosyasına tıklayarak indirebilirsiniz. Bu sayfa hazırlanırken en güncel version **v1.0.4** idi, fakat siz bu yazıyı okurken daha güncel bir versiyon varsa onu indirebilirsiniz.
 
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/d91debcc-f684-48af-9786-559e327574e9)
 

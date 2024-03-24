@@ -22,8 +22,10 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 
 <img width="325" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/88c0e4bd-2c03-4204-9e7b-8b4c7bef9d8b">
 
-**Send Altitude:** if true the tracker sends altitude in the encoded gps data. Default is true.
+**Send Altitude:** If true the tracker sends altitude in the encoded GPS data. Default is true.
 
-**Send TX Count:** If true send transmit count since power up. Default is false.
+**Send TX Count:** If true tracker sends transmit count since power up. Default is false.
 
+**Send Temperature:** If true the tracker sends temperature in APRS comment. Default is true.
 
+**Send Humidity:** If true the tracker sends humidity in APRS comment. Default is true.

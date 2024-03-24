@@ -1,1 +1,7 @@
-Welcome to the LightLoRaAPRS wiki!
+Welcome to the LightLoRaAPRS Wiki! This wiki contains guides for the LightLoRaAPRS software, which is customized and optimized for use with [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0) hardware.
+
+* [Setup (Configuration) Mode](https://github.com/lightaprs/LightLoRaAPRS/wiki/Setup-(Configuration)-Mode)
+* [Putting the Device into Programming Mode](https://github.com/lightaprs/LightLoRaAPRS/wiki/Putting-the-Device-into-Programming-Mode)
+* [Web (OTA) Firmware Update](https://github.com/lightaprs/LightLoRaAPRS/wiki/Web-(OTA)-Firmware-Update)
+
+

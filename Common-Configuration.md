@@ -22,3 +22,6 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 | Display Timeout (secs)  | Time before turning it off after transmitting or receiving a packet |
 | Turn 180: | Turn 180 degrees the OLED screen |
 
+<img width="339" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/94fe1a33-e40f-4c32-94cc-e7a076270c98">
+
+Do not change LoRa parameters above. These are standard parameters required for the LoRa APRS system. Especially do not change the Power value. The SX1268 module has a maximum value of 22 dBm, but the EByte LoRa module has a built-in LNA, amplifying it to 30 dBm.

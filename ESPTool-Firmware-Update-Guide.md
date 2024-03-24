@@ -1,4 +1,4 @@
-# LightTracker Plus LightLoRaAPRS Software Update Guide
+# LightTracker Plus LightLoRaAPRS Software Update Guide using ESPTool
 
 If you have the [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0/) and need a software update, you can perform the update using one of the following methods.
 

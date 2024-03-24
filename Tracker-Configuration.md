@@ -40,6 +40,8 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 
 ### Smart Beacon Configuration
 
+![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/b9c8003a-dcd4-4633-8366-1b39ba187e94)
+
 **Active:** true , means it calculates the time between beacons as a product of speed, course, time, distance and angle of your movement. When “false” is selected “Non-Smart Interval” will be used as a time between beacons.
 
 **Slow Rate**: number of seconds as the longest time between beacons.
@@ -52,8 +54,14 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 
 **Turn Min Angle** + **Turn Slope**: are being used together as the angle and the change in angle corresponded to speed to calculate if the course has been changed enough to send a beacon.
 
-For more info and sample settings of Smart Beacon, check out following links:
+**Check Battery Voltage**: If true and battery voltage is lower than 3.5V, forcing smart beaconing to use lowest rate to save battery.
+
+For more info and sample settings for Smart Beacon, check out following links:
 
 [https://gist.github.com/m5mat/3a87b00ac553dc95f41467f80911c0d1](https://gist.github.com/m5mat/3a87b00ac553dc95f41467f80911c0d1)
 
 [https://www.w8wjb.com/qth/QTHHelp/English.lproj/adv-smartbeaconing.html](https://www.w8wjb.com/qth/QTHHelp/English.lproj/adv-smartbeaconing.html)
+
+<img width="343" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a0e99a4a-e56f-4152-b967-dc27e323af46">
+
+If **Deep Sleep** is enabled, immediately after every beacon (TX), the ESP32 puts itself and the other subsystems (GPS, LoRa, display, etc.) into a deep sleep state. During this period, very little power is drained from the battery.

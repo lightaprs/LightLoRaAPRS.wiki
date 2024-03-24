@@ -31,7 +31,7 @@ When you open the above link with Chrome on your computer, you will see a page l
 
 On the opened page, first, click the "Connect" button, and you will see a popup window like the one below.
 
-![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/ceb069dd-2134-47db-ade7-c280c2f6fba9)
+<img width="469" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/d023d95f-9810-4188-9f5f-5e800dee2062">
 
 In the popup window above, select the line that says "**USB JTAG/serial debug unit**" and then click the "**Connect**" button.
 

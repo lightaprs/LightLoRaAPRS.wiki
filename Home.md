@@ -3,5 +3,6 @@ Welcome to the LightLoRaAPRS Wiki! This wiki contains guides for the LightLoRaAP
 * [Setup (Configuration) Mode](https://github.com/lightaprs/LightLoRaAPRS/wiki/Setup-(Configuration)-Mode)
 * [Putting the Device into Programming Mode](https://github.com/lightaprs/LightLoRaAPRS/wiki/Putting-the-Device-into-Programming-Mode)
 * [Web (OTA) Firmware Update](https://github.com/lightaprs/LightLoRaAPRS/wiki/Web-(OTA)-Firmware-Update)
+* [ESPTool (USB) Firmware Update Guide](https://github.com/lightaprs/LightLoRaAPRS/wiki/ESPTool-Firmware-Update-Guide)
 
 

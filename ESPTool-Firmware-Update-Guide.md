@@ -51,6 +51,8 @@ Before selecting the firmware file, you should first change the Flash Address va
 
 After that, use the "**Choose File**" option to select the firmware_vX_X_X.bin file that you downloaded.
 
+**IMPORTANT NOTE:** When you unzip the file, you will notice two different firmware files. One is named "firmware_low_power_for_tracker_and_digipeater.bin," which is compiled with a lower processor speed and thus consumes less power. However, it can only be used in Tracker and Digipeater modes. In iGate mode, a Wi-Fi connection is required, and lower processor speeds can cause issues. If you are specifically using the Tracker mode and battery consumption is important, you can upload this file.
+
 **IMPORTANT NOTE:** Firmware updates do not erase or reset the configuration settings on the device (such as your call sign, Wi-Fi passwords, etc.). To reset them, another file (spiffs.bin) needs to be uploaded to a different flash address. You can find information about this at the end of the text.
 
 <img width="562" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/8665836a-1643-4a5f-b9f0-5e9ae820fd6c">

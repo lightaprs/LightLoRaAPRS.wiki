@@ -36,7 +36,7 @@ Click on the "**Web (OTA) Firmware Update**" option.
 
 ## 5. Choose Firmware
 
-_**IMPORTANT:** When you unzip the file, you will notice two different firmware files. One is named "**firmware_low_power_for_tracker_and_digipeater.bin**", which is compiled with a lower processor speed and thus consumes less power. However, it can only be used in Tracker and Digipeater modes. In iGate mode, a Wi-Fi connection is required, and lower processor speeds can cause issues. If you are specifically using the Tracker mode and battery consumption is important, you can upload this file. Otherwise use "firmware.bin"_
+_**IMPORTANT:** When you unzip the file, you will notice two different firmware files. One is named "**firmware_low_power.bin**", which is compiled with a lower processor speed and thus consumes less power. However, it can only be used in Tracker and Digipeater modes. In iGate mode, a Wi-Fi connection is required, and lower processor speeds can cause issues. If you are specifically using the Tracker mode and battery consumption is important, you can upload this file. Otherwise use "firmware.bin"_
 
 Select the "**firmware.bin**" file downloaded in the first step.
 

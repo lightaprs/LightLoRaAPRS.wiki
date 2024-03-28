@@ -30,6 +30,10 @@ A. Check out [aprs.fi](https://aprs.fi) and look for symbols containing letter "
 
 <img width="759" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/f66cd21c-49a6-4bf3-a78c-9824579aac1e">
 
+### Q. Is LightTracker Plus and firmware is compatible with other LoRa APRS Trackers, iGates and Digipeaters.
+
+A. Yes, it is compatible.
+
 ### Q. Can I use LightTracker Plus and this software for high altitude (weather) balloon tracking?
 
 A. Absolutely. Check out this wiki page: [High Altitude Balloon (HAB) Tracker Mode](https://github.com/lightaprs/LightLoRaAPRS/wiki/High-Altitude-Balloon-(HAB)-Tracker-Mode)

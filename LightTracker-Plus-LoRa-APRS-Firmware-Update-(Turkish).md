@@ -46,7 +46,7 @@ Yukarıdaki popup ekranında da üzerinde "**USB JTAG/serial debug unit**" yazan
 
 <img width="607" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a2fd7e1a-6d7b-481e-b281-225cca5aa8c9">
 
-**ÖNEMLİ NOT:** zip dosyasını açınca içinde iki farklı firmware dosyası farkedeceksiniz. "**firmware_low_power_for_tracker_and_digipeater.bin**" olan daha düşük işlemci hızı ile derlenmiş ve dolayısıyla daha az güç tüketen bir firmware. Lakin sadece Tracker ve Digipeater modlarında kullanılabiliyor. iGate modunda Wi-Fi bağlantısı gerektiği için düşük işlemci hızlarında sorun oluyor. Özellikle eğer Tracker modunu kullanıyor ve pil tüketimi önemliyse bu dosyayı yükleyebilirsiniz.
+**ÖNEMLİ NOT:** zip dosyasını açınca içinde iki farklı firmware dosyası farkedeceksiniz. "**firmware_low_power.bin**" olan daha düşük işlemci hızı ile derlenmiş ve dolayısıyla daha az güç tüketen bir firmware. Lakin sadece Tracker ve Digipeater modlarında kullanılabiliyor. iGate modunda Wi-Fi bağlantısı gerektiği için düşük işlemci hızlarında sorun oluyor. Özellikle eğer Tracker modunu kullanıyor ve pil tüketimi önemliyse bu dosyayı yükleyebilirsiniz.
 
 Yazılım dosyasını (firmware) seçmeden önce ilk olarak Flash Address değerini **0x10000** olarak değiştiriyoruz. 
 (**ÖNEMLİ:** Sayfa yüklendiğinde hazır olarak 0x1000 değeri geliyor, o değeri 0x10000 yapmanız gerekiyor. Yani sonuna bir sıfır daha eklenecek.)

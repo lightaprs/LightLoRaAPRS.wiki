@@ -11,3 +11,7 @@ A. There are several reasons :) First of all, setting up a LoRa APRS iGate or Di
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/97de10fe-2029-4f51-b0f3-bda3c6501793)
 
 Finally, LoRa modules have much better energy consumption compared to AFSK radio modules.
+
+### Q. If I purchase LightTracker Plus, should I also install LoRa APRS firmware?
+
+A. No, you shouldn't. The LightTracker Plus is shipped preloaded with LoRaAPRS software. All you need to do is configure it using the web interface.

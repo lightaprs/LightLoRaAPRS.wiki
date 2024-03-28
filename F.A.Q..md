@@ -19,3 +19,13 @@ A. No, you shouldn't. The LightTracker Plus is shipped preloaded with LoRaAPRS s
 ### Q. What about updates, how can I upload the latest updates ?
 
 A. It's also very easy; the most convenient way is the use [Web (OTA) Firmware Update](https://github.com/lightaprs/LightLoRaAPRS/wiki/Web-(OTA)-Firmware-Update) method.
+
+### Q. I need a tracker only; should I set up an iGate too?
+
+A. If there are LoRa iGates in your neighborhood/area or a LoRa digipeater on a hilltop facing your location, you don't need to set up an iGate. If not, you should purchase two LightTracker Plus devices and set up one of them as a tracker and the other as the iGate.
+
+### Q. How can I find LoRa iGates in my area?
+
+A. Check out [aprs.fi](https://aprs.fi) and look for symbols containing letter "L".
+
+<img width="759" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/f66cd21c-49a6-4bf3-a78c-9824579aac1e">

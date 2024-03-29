@@ -18,6 +18,8 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 
 **Longitude:** Use Decimal Degrees (Google Maps format), for example: -111.736
 
+If you need a GPS Coordinate Converter, try this one: [https://boulter.com/gps/](https://boulter.com/gps/)
+
 <img width="509" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/ccf1c00f-e39f-4d50-ab33-6ebd8086820f">
 
 **Weather Station:** APRS Weather station mode is enabled using on board temperature and humidity sensor.

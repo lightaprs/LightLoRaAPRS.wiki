@@ -21,3 +21,13 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 <img width="509" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/ccf1c00f-e39f-4d50-ab33-6ebd8086820f">
 
 **Weather Station:** APRS Weather station mode is enabled using on board temperature and humidity sensor.
+
+### Digi Configuration
+
+<img width="264" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/0cd6f8ab-fda0-4fb7-9218-a0ab1f3b54ab">
+
+**Repeat APRS Messages Only:** If this option is enabled, iGate repeat every packet which contains message data type identifier as follows:
+
+**Repeat All Packets If APRS-IS Connection Lost:** If this option is enabled and internet connection is lost, iGate run as full digipeater mode and repeat all packets, not only message packets.
+
+<img width="704" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/9e0a9e38-c258-4aa2-b347-ec51c4088412">

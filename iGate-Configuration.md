@@ -55,3 +55,9 @@ If you need a GPS Coordinate Converter, try this one: [https://boulter.com/gps/]
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/b348a940-b5c9-4204-96ac-f22e88426e0f)
 
 Add your WiFi info : SSID + password.
+
+### Network Configuration
+
+<img width="343" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/a82d54d4-93c4-4678-9a62-27558115da7a">
+
+**Use DHCP:** If enabled, IP address automatically assigned by your gateway. If not, static IP address is used.

@@ -49,3 +49,9 @@ If you need a GPS Coordinate Converter, try this one: [https://boulter.com/gps/]
 **Port:** 14580
 
 **Filter:** use your preferred filter or leave blank
+
+### WiFi Configuration
+
+![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/b348a940-b5c9-4204-96ac-f22e88426e0f)
+
+Add your WiFi info : SSID + password.

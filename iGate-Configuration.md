@@ -33,3 +33,19 @@ If you need a GPS Coordinate Converter, try this one: [https://boulter.com/gps/]
 **Repeat All Packets If APRS-IS Connection Lost:** If this option is enabled and internet connection is lost, iGate run as full digipeater mode and repeat all packets, not only message packets.
 
 <img width="704" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/9e0a9e38-c258-4aa2-b347-ec51c4088412">
+
+### APRS-IS Configuration
+
+<img width="342" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/ba4b56a0-83f6-4276-a13a-9a2f9e9f343a">
+
+**Active:** Enable APRS-IS Connection
+
+**Passcode:** APRS-IS passcode generated with your Callsign
+
+**Auto Server:** Enable auto APRS-IS [server selection based on your location](https://github.com/lightaprs/LightLoRaAPRS/blob/main/src/aprsis.cpp#L17).
+
+**Server:** APRS-IS server used if auto server is not enabled.
+
+**Port:** 14580
+
+**Filter:** use your preferred filter or leave blank

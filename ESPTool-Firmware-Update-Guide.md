@@ -69,7 +69,6 @@ Now you can check whether the new software is in operation by turning your devic
 
 ### Configuration File Upload/Reset
 
-
 If you want to reset all settings on your device or if no configuration file has ever been uploaded to the device (or if the device's flash has been erased), you also need to update the "**spiffs.bin**" file as shown below, selecting the flash address as "**0x670000**"
 
 <img width="600" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/bad3059f-14c2-4f6d-98dd-0ee13d07e622">

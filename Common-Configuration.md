@@ -4,12 +4,13 @@ This page contains settings which are used common for all three modes (Tracker, 
 
 _**IMPORTANT**: Don't forget to click on the "Update" button after making any changes to the options._
 
-<img width="342" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/7d76d08e-ac20-4ddb-9bf5-61cb590b27e9">
+<img width="379" alt="image" src="https://github.com/user-attachments/assets/fb0a65ed-f34c-4f35-9a2f-a7092a7d19ad">
 
 | Option | Description |
 |---|---|
 | Debug | Enables detailed logging to Serial Console. |
 | Device Mode | Select Tracker, iGate or Digi (Default is Tracker) <br> to change the device mode.|
+| Device Model | Select LightTracker Plus 1.0, LightGateway (Solar) Plus 1.0, LightGateway 1.0 <br> to change the device model.|
 | Metric System | Disable this option if you need Imperial units <br> this option does not affect calculations. Visual only, no effect on calculations |
 | Temperature Sensor Correction (Celcius) | If you want to use the on-board temperature sensor <br> as an ambient sensor, you need to calibrate it using this correction value.|
 | Humidity Sensor Correction (%) | If you want to use the on-board humidity sensor <br> as an ambient sensor, you need to calibrate it using this correction value. |

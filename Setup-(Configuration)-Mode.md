@@ -8,11 +8,11 @@ To access the setup menu, first, put your device in setup mode. You can do this 
 
 Connect your computer to the following Access Point listed in your computer's Wi-Fi settings:
 
-**SSID:** Light_Tracker_Plus
+**SSID:** LightLoRa_XXXXX_V1.X.X
 
 **Password:** Light12345
 
-![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/51a4df00-c154-4192-8a30-70d4769858df)
+![image](https://github.com/user-attachments/assets/3fe60a0e-d680-4445-a044-f8292ed37c0b)
 
 After connecting, type the following URL into your browser's address bar (preferably Chrome if possible) and press enter:
 

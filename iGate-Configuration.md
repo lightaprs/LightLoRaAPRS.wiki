@@ -10,7 +10,7 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 
 **Callsign:** Your callsign with SSID
 
-**Use GPS if Possible:** Enable this option if you want to use GPS location for your iGate
+**Use GPS if Possible:** Enable this option if you want to use GPS location for your iGate (and if there is a GPS module connected to your device)
 
 **GPS Timeout:** If GPS is enabled but can not acquire a GPS fix, following latitude and longitude values used after this timeout (seconds).
 

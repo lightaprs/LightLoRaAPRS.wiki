@@ -15,6 +15,12 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 | Temperature Sensor Correction (Celcius) | If you want to use the on-board temperature sensor <br> as an ambient sensor, you need to calibrate it using this correction value.|
 | Humidity Sensor Correction (%) | If you want to use the on-board humidity sensor <br> as an ambient sensor, you need to calibrate it using this correction value. |
 
+If you purchased LightGateway 1.0, do not forget to change Device Mode and Device Model settings.
+
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/f76253c5-2a52-4e60-86c2-0dc9b5a7fea8">
+
+------------------------
+
 <img width="340" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/0dada72e-f013-4351-b4d3-37591a390275">
 
 | Option | Description |
@@ -22,6 +28,8 @@ _**IMPORTANT**: Don't forget to click on the "Update" button after making any ch
 | Always On | If false it will turn on the screen only when TX or RX |
 | Display Timeout (secs)  | Time before turning it off after transmitting or receiving a packet |
 | Turn 180: | Turn 180 degrees the OLED screen |
+
+------------------------
 
 <img width="339" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/94fe1a33-e40f-4c32-94cc-e7a076270c98">
 

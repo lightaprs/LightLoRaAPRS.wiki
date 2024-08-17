@@ -6,7 +6,7 @@
 
 **Symbol Table:** For alternatif symbols use. Default table is "L" for LoRa.
 
-**Use GPS if Possible:** Enable this option if you want to use GPS location for your iGate
+**Use GPS if Possible:** Enable this option if you want to use GPS location for your Digipeater (and if there is a GPS module connected to your device)
 
 **GPS Timeout:** If GPS is enabled but can not acquire a GPS fix, following latitude and longitude values used after this timeout (seconds).
 

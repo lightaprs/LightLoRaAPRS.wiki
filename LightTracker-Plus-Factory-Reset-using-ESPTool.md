@@ -59,6 +59,6 @@ After adding all addresses and selecting the related files, click the "**Program
 
 Then, the firmware uploading process to the device begins. After about 7-8 seconds, you should see a log at the bottom of the console screen like the one below.
 
-<img width="628" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/01f97ff6-7cce-413c-8086-42165e1d3004">
+<img width="630" alt="image" src="https://github.com/user-attachments/assets/f0c93025-8a7c-49ca-aad7-0a313f7db531" />
 
 Now you can check whether the new software is in operation by turning your device off and on. When the device first starts up, it briefly displays the "Version" information on the screen. If the version displayed on the screen matches the one you installed, the update process has been successful.

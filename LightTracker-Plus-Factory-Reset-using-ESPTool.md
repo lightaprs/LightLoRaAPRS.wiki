@@ -1,6 +1,6 @@
 # LightTracker Plus Factory Reset using ESPTool
 
-If you have the [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0/) and need a software update, you can perform the update using one of the following methods.
+If you have the [LightTracker Plus](https://github.com/lightaprs/LightTracker-Plus-1.0/) and need a factory reset, you can perform the update using one of the following methods.
 
 **NOTE:** If the methods below seem difficult and you have a computer with Wi-Fi capability at home, you can update more easily using [the method described in this link](https://github.com/lightaprs/LightLoRaAPRS/wiki/Web-(OTA)-Firmware-Update).
 

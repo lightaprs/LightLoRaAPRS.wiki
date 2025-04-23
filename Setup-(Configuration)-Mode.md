@@ -1,6 +1,6 @@
 ## 1. Put Your Device in Setup Mode
 
-To access the setup menu, first, put your device in setup mode. You can do this by resetting your device using the "**RESET**" button or by powering it off and on again. Upon startup (within 7 seconds), press the "**BOOT**" button three times. This action will put your device in setup mode, and you will see Access Point information on the OLED display if connected.
+To access the setup menu, first, put your device in setup mode. You can do this by resetting your device using the "**RESET**" button or by powering it off and on again. Upon startup (within 7 seconds), press the "**BOOT**" button several times. This action will put your device in setup mode, and you will see Access Point information on the OLED display if connected.
 
 ![image](https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/c270c6ab-e247-4c10-baaf-aff4415ff0ca)
 
